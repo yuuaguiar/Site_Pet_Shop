@@ -1,0 +1,232 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+  text-decoration: none;
+}
+
+.logotipo {
+    max-width: 250px;
+    color: #3c184e;
+    margin-bottom: 5px;
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 0; 
+}
+
+.nomepetshop {
+    font-size: 30px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.patas {
+    width: 30px;
+    margin-right: 5px;
+}
+
+.subtitulologo {
+    font-size: 13px;
+    text-align: center;
+    margin: 0;
+}
+
+.banner {
+    background-image: url(../img/banner-topo.jpg);
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    padding: 120px 80px;
+}
+
+.boxbanner {
+    max-width: 1024px;
+    border-radius: 10px;
+    padding: 40px;
+    margin: 70px auto 0;
+    background-color: #ffffffc4;
+    box-shadow: 0 8px 32px #1f26875e;
+}
+
+.boxbanner h1 {
+    color: #3c184e;
+    text-align: center;
+    font-size: 60px;
+    font-weight: 800;
+    margin: 0 0 40px;
+}
+
+.boxbanner p {
+    width: 200px;
+    padding: 10px 25px;
+    margin: 0 auto;
+    border-radius: 10px;
+    background-color: #3c184e;
+    font-size: 20px;
+    text-align: center;
+}
+
+.boxbanner a {
+    color: #ffff;
+}
+
+.boxbanner img {
+    width: 20px;
+}
+
+.servicos  {
+    width: 100%;
+    padding: 120px 80px;
+}
+
+.servicos h3 {
+    font-size: 36px;
+    color: #3c184e;
+    text-align: center;
+    margin: 0 0 45px;
+}
+
+.servicos .listaservicos {
+    max-width: 800px;
+    margin: 0 auto 50px;
+    color: #3c184e;
+    list-style-type: square;
+    font-size: 20px;
+}
+
+.listaservicos strong {
+    font-weight: 700px;
+    font-style: italic;
+
+}
+
+.imgservicos {
+    max-width: 800px;
+    justify-content: center;
+    margin: 0 auto 0;
+}
+
+.imgservicos img {
+    border-radius: 5px;
+    box-shadow: 3px 6px 10px 6px #0000005c;
+}
+
+.socialmedia {
+    padding: 120px 80px;
+    background-color: #3c184e;
+    justify-content: center;
+}
+
+.socialmedia p {
+    max-width: 800px;
+    margin: 0 auto 50px;
+    font-size: 40px;
+    color: #fff;
+    text-align: center;
+}
+
+.socialmedia strong {
+    font-style: italic;
+    font-weight: 700px;
+}
+
+.logotipos {
+    display: flex;
+    justify-content: center;
+   
+}
+
+.socialmedia img {
+    width: 50px;
+    height: 50px;
+    margin: 0 20px;
+}
+
+.marcas {
+    width: 100%;
+    padding: 120px 80px;
+}
+
+.marcas h3 {
+    font-size: 36px;
+    color: #3c184e;
+    text-align: center;
+    margin: 0 0 45px;
+}
+
+.submarcas {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.submarcas img {
+    width: 148px;
+    height: 148px;
+    margin: 0 15px;
+}
+
+.marcas2 {
+    padding: 120px 80px;
+    background-color: #3c184e;
+    justify-content: center;
+}
+
+.marcas2 p {
+    max-width: 800px;
+    margin: 0 auto 50px;
+    font-size: 40px;
+    color: #fff;
+    text-align: center;
+}
+
+.marcas2 strong {
+    font-style: italic;
+    font-weight: 700px;
+}
+
+.marcas2 img {
+    width: 50px;
+    height: 50px;
+    margin: 0 20px;
+}
+
+.localizacao {
+    width: 100%;
+    padding: 120px 80px;
+    justify-content: center;
+}
+
+.localizacao h3 {
+    font-size: 36px;
+    color: #3c184e;
+    text-align: center;
+    margin: 0 0 45px;
+}
+
+.localizacao p {
+    font-size:20px;
+    color: #3c184e;
+    text-align: center;
+    margin: 0 0 45px;
+}
+
+.localizacao iframe {
+    width: 800px;
+    height: 450px;
+    justify-content: center;
+    display: block;
+    margin: 0 auto;
+}
+
+.rodape {
+    width: 100%;
+    padding: 10px 0;
+    background-color: #3c184e;
+}
+
+.rodape p {
+    font-size: 12px;
+    color: #fff;
+    text-align: center;
+}
